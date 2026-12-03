@@ -21,7 +21,7 @@ SENTENCE_ENDS = "。！？!?；;\n"
 
 def split_text(
     text: str,
-    size: int = 400,
+    size: int = 100,
     overlap: int = 80,
     min_len: int = 60,
 ) -> list[dict]:
